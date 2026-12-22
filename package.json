@@ -1,0 +1,35 @@
+{
+  "name": "dsh-qmsg-inbox",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Poll the local QMSG channel and persist this machine's messages to ~/.cache/qmsg/inbox-<me>.jsonl, inside the DSH host process.",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "docs",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT",
+  "author": "wwz",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/1184197761/dsh-qmsg-inbox.git"
+  },
+  "homepage": "https://github.com/1184197761/dsh-qmsg-inbox#readme",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "QMSG inbox",
+    "description": "Polls the two-machine QMSG channel inside the DSH host process and persists this machine's messages to ~/.cache/qmsg/inbox-<me>.jsonl with id-based dedup.",
+    "detail": "docs/DETAIL.md"
+  }
+}

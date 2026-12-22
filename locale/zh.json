@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "QMSG 收件箱",
+    "description": "在宿主进程里轮询双机通道，把发给本机的消息去重落盘到 ~/.cache/qmsg/inbox-<me>.jsonl。",
+    "detail": "docs/DETAIL.md"
+  }
+}

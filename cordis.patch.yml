@@ -1,0 +1,13 @@
+# 包内缺省配置 = 通用形态：身份按 config.me → 环境变量 QMSG_ME → config.hostnames 映射 → 兜底 desktop。
+# 需要固定身份、换端口或按主机名自动判身份时，在 profile 的 cordis.patch.yml 里覆盖 me / base / hostnames，
+# 不进分发包。
+- insert:
+    - id: qmsg-inbox
+      name: 'dsh-qmsg-inbox'
+      config:
+        base: http://127.0.0.1:18800
+        intervalSec: 60
+        limit: 200
+        # hostnames:
+        #   'MY-DESKTOP': desktop
+        #   'MY-LAPTOP': laptop
